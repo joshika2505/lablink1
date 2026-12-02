@@ -1,11 +1,12 @@
 import 'dotenv/config';
 import { createApp } from '../server.js';
 import type { VercelRequest, VercelResponse } from '@vercel/node';
+import type express from 'express';
 
 // Cache the app instance across warm invocations (Vercel reuses function instances)
-let appPromise: Promise<ReturnType<typeof createApp>> | null = null;
+let appPromise: Promise<express.Express> | null = null;
 
-function getApp() {
+function getApp(): Promise<express.Express> {
   if (!appPromise) {
     appPromise = createApp();
   }

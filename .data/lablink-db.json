@@ -73,8 +73,8 @@
     },
     {
       "id": "usr-admin",
-      "email": "joshika2505@gmail.com",
-      "name": "Marcus Chen",
+      "email": "admin@lablink.edu",
+      "name": "Admin User",
       "role": "admin",
       "department": "Campus Lab Operations",
       "title": "Platform Administrator",
@@ -85,15 +85,75 @@
         "Safety Officer",
         "Calibration Lead"
       ],
-      "passwordHash": ""
+      "passwordHash": "7665bfa47e9a53591ab547f289ebc3e0:67c321ac28cabfa1167bd30395ae52bc8883d6a9403ba5dc87372453939bfe44d31e85817c0c8a95f0cc5bb441fd5a6ee0b068b6b351c04e37c8b732c7c879b8"
+    },
+    {
+      "id": "usr-1796208363654",
+      "email": "test@lablink.edu",
+      "name": "Test User",
+      "role": "student",
+      "facultyApprovalStatus": "none",
+      "department": "Bioengineering",
+      "title": "Student • Bioengineering",
+      "weeklyQuotaHours": 6,
+      "usedHoursThisWeek": 2,
+      "certifications": [
+        "General Lab Safety"
+      ],
+      "passwordHash": "d9a9bf6d95c989d977ebf73989083bd8:aeda6a848e6309fb66c957a51a774f8026d0183095e5977e11963394ca69b2ff919f9494d0a345e1104d089aadf252feddaffa9e67ee39935b94771d8bf86f7b"
+    },
+    {
+      "id": "usr-1796208554629",
+      "email": "test2@lablink.edu",
+      "name": "Test User 2",
+      "role": "student",
+      "facultyApprovalStatus": "none",
+      "department": "Computer Science",
+      "title": "Student • Computer Science",
+      "weeklyQuotaHours": 6,
+      "usedHoursThisWeek": 2,
+      "certifications": [
+        "General Lab Safety"
+      ],
+      "passwordHash": "34c541d421e2baa346954730dc8c7105:de5a955eab2e0ca35786b3357be998e37bc2253a26a4dd8bd1276f8fa7c1030f9bc677a4ac2da12c17d5026494293eb66dc7d885fdccc0ebf625a108d59630a5"
+    },
+    {
+      "id": "usr-1796208775259",
+      "email": "test3@lablink.edu",
+      "name": "Test User 3",
+      "role": "student",
+      "facultyApprovalStatus": "none",
+      "department": "Computer Science",
+      "title": "Student • Computer Science",
+      "weeklyQuotaHours": 6,
+      "usedHoursThisWeek": 0,
+      "certifications": [
+        "General Lab Safety"
+      ],
+      "passwordHash": "bcd8821d1497024a09058b92685e6bdb:d11a2ee099db892579c51288e2824d94f97d2d3480e909e406795bbc74d9f2bc070510a2163c005a17881cb7b5b86bb572aea0a0eff43b0b0125ebc2ad5ec7de"
+    },
+    {
+      "id": "usr-1796208883784",
+      "email": "test4@lablink.edu",
+      "name": "Test User 4",
+      "role": "student",
+      "facultyApprovalStatus": "none",
+      "department": "Computer Science",
+      "title": "Student • Computer Science",
+      "weeklyQuotaHours": 6,
+      "usedHoursThisWeek": 2,
+      "certifications": [
+        "General Lab Safety"
+      ],
+      "passwordHash": "7abc5d9a8c2135c7683abaa3d4ca8a34:773bc31a20271f1e3f4406254bf7993e17f9b67b6c7f467f0d624fe9e1b3086df34678341c2fc2a6fd47c5a15ef6973ef8e632cdaf0fd65428256038c3be2bec"
     }
   ],
   "authorizedAdmins": [
     {
-      "email": "joshika2505@gmail.com",
-      "name": "Marcus Chen",
-      "grantedBy": "System Setup",
-      "createdAt": "2026-11-23T09:55:54.381Z"
+      "email": "admin@lablink.edu",
+      "name": "Admin User",
+      "grantedBy": "Initial Setup",
+      "createdAt": "2026-12-02T10:46:27.116Z"
     }
   ],
   "departments": [
@@ -277,7 +337,7 @@
       "biosafetyLevel": "Sample Lab Data",
       "nextSlotLabel": "Today, 1:00 PM",
       "lastCalibrated": "Nov 10",
-      "totalBookings": 421,
+      "totalBookings": 422,
       "shortPurpose": "Build quick circuits, sensor prototypes, and LED or motor projects.",
       "description": "Complete Arduino Uno starter box with breadboard, jumper wires, sensors, servos, and USB cable for class projects and prototypes.",
       "specsPreview": "Arduino Uno R3 • Breadboard • 20+ Sensors & Motors",
@@ -435,7 +495,7 @@
       "biosafetyLevel": "Sample Lab Data",
       "nextSlotLabel": "Today, 3:00 PM",
       "lastCalibrated": "Nov 14",
-      "totalBookings": 686,
+      "totalBookings": 688,
       "shortPurpose": "Print custom plastic parts, robot brackets, and project cases from CAD files.",
       "description": "Fast auto-leveling desktop 3D printer supporting PLA and PETG filaments for rapid student prototypes.",
       "specsPreview": "250 × 210 × 210 mm • PLA & PETG • Auto Bed Level",
@@ -1187,6 +1247,38 @@
   ],
   "projects": [
     {
+      "id": "proj-1796208952445",
+      "ownerId": "usr-1796208883784",
+      "ownerName": "Test User 4",
+      "title": "Test Project",
+      "grantCode": "DEPT-2026",
+      "department": "Bioengineering",
+      "category": "Research",
+      "description": "Test description",
+      "deadline": "2026-12-31",
+      "progress": 15,
+      "tone": "mint",
+      "icon": "science",
+      "recommendedEquipmentIds": [],
+      "status": "active"
+    },
+    {
+      "id": "proj-1796208375309",
+      "ownerId": "usr-1796208363654",
+      "ownerName": "Test User",
+      "title": "Test Project",
+      "grantCode": "TEST-001",
+      "department": "Bioengineering",
+      "category": "Research",
+      "description": "A test project",
+      "deadline": "2026-12-31",
+      "progress": 15,
+      "tone": "mint",
+      "icon": "science",
+      "recommendedEquipmentIds": [],
+      "status": "active"
+    },
+    {
       "id": "proj-arduino",
       "ownerId": "usr-alex",
       "ownerName": "Alex Rivera",
@@ -1251,6 +1343,54 @@
     }
   ],
   "bookings": [
+    {
+      "id": "bk-1796208897458",
+      "equipmentId": "eq-3d-printer",
+      "equipmentName": "3D Printer",
+      "userId": "usr-1796208883784",
+      "userName": "Test User 4",
+      "userRoleTitle": "Student • Computer Science",
+      "projectId": "proj-1",
+      "projectTitle": "General Lab Research",
+      "date": "2026-12-20",
+      "startHour": 10,
+      "durationHours": 2,
+      "status": "confirmed",
+      "totalCost": 24,
+      "createdAt": "2026-12-02T10:54:57.458Z"
+    },
+    {
+      "id": "bk-1796208570733",
+      "equipmentId": "eq-3d-printer",
+      "equipmentName": "3D Printer",
+      "userId": "usr-1796208554629",
+      "userName": "Test User 2",
+      "userRoleTitle": "Student • Computer Science",
+      "projectId": "proj-1",
+      "projectTitle": "General Lab Research",
+      "date": "invalid-date",
+      "startHour": 10,
+      "durationHours": 2,
+      "status": "confirmed",
+      "totalCost": 24,
+      "createdAt": "2026-12-02T10:49:30.733Z"
+    },
+    {
+      "id": "bk-1796208381893",
+      "equipmentId": "eq-arduino-kit",
+      "equipmentName": "Arduino Starter Kit",
+      "userId": "usr-1796208363654",
+      "userName": "Test User",
+      "userRoleTitle": "Student • Bioengineering",
+      "projectId": "proj-1796208375309",
+      "projectTitle": "Test Project (TEST-001)",
+      "date": "2026-12-10",
+      "startHour": 10,
+      "durationHours": 2,
+      "status": "confirmed",
+      "totalCost": 10,
+      "createdAt": "2026-12-02T10:46:21.893Z"
+    },
     {
       "id": "bk-1795429127879",
       "equipmentId": "eq-arduino-kit",
@@ -1391,6 +1531,168 @@
     }
   ],
   "conflicts": [
+    {
+      "id": "fs-9928",
+      "caseCode": "CASE #FS-9928",
+      "equipmentId": "eq-3d-printer",
+      "equipmentName": "3D Printer",
+      "bayLabel": "Sample Lab · 3D Printing Hub, Room 08",
+      "date": "2026-12-20",
+      "conflictStartHour": 10,
+      "conflictEndHour": 12,
+      "status": "open",
+      "fairnessScore": 84,
+      "headlineRecommendation": "Keep Test User 4 in 10:00–12:00 & move Test User 4 to 2026-12-20, 08:00 – 10:00",
+      "explanation": "Test User 4 scored 66/100 vs Test User 4's 66/100 across deadline urgency, weekly quota fairness, safety training match, and project fit. A real conflict-free slot (2026-12-20, 08:00 – 10:00 on 3D Printer) is available for Test User 4. Faculty make the final approval decision.",
+      "candidates": [
+        {
+          "bookingId": "bk-1796208897458",
+          "studentId": "usr-1796208883784",
+          "studentName": "Test User 4",
+          "studentInitials": "TU",
+          "studentTitle": "Student • Computer Science",
+          "projectTitle": "General Lab Research",
+          "deadlineDescription": "No project deadline attached",
+          "hoursUntilDeadline": 168,
+          "priorityScore": 66,
+          "weeklyUsedHours": 2,
+          "weeklyQuotaHours": 6,
+          "requestedStartHour": 10,
+          "requestedDurationHours": 2,
+          "recommended": true,
+          "scoreBreakdown": {
+            "deadlineScore": 13,
+            "fairnessScore": 14,
+            "compatibilityScore": 18,
+            "availabilityScore": 16,
+            "requirementScore": 5
+          }
+        },
+        {
+          "bookingId": "req-fs-9928",
+          "studentId": "usr-1796208883784",
+          "studentName": "Test User 4",
+          "studentInitials": "TU",
+          "studentTitle": "Student • Computer Science",
+          "projectTitle": "General Lab Research",
+          "deadlineDescription": "No project deadline attached",
+          "hoursUntilDeadline": 168,
+          "priorityScore": 66,
+          "weeklyUsedHours": 2,
+          "weeklyQuotaHours": 6,
+          "requestedStartHour": 10,
+          "requestedDurationHours": 2,
+          "recommended": false,
+          "scoreBreakdown": {
+            "deadlineScore": 13,
+            "fairnessScore": 14,
+            "compatibilityScore": 18,
+            "availabilityScore": 16,
+            "requirementScore": 5
+          }
+        }
+      ],
+      "factors": [
+        {
+          "title": "Deadline Urgency",
+          "icon": "schedule",
+          "tone": "mint",
+          "detail": "Test User 4: 13/28 pts (No project deadline attached)."
+        },
+        {
+          "title": "Quota Fairness",
+          "icon": "balance",
+          "tone": "blue",
+          "detail": "Test User 4 used 2.0h/6h vs Test User 4's 2.0h/6h."
+        },
+        {
+          "title": "Safety & Tool Fit",
+          "icon": "verified_user",
+          "tone": "pink",
+          "detail": "Compatible cert & real open window found: 2026-12-20, 08:00 – 10:00."
+        }
+      ],
+      "alternatives": [
+        {
+          "id": "alt-1",
+          "badge": "Same Day Open",
+          "score": 92,
+          "timeLabel": "2026-12-20, 08:00 – 10:00",
+          "date": "2026-12-20",
+          "startHour": 8,
+          "durationHours": 2,
+          "equipmentId": "eq-3d-printer",
+          "equipmentName": "3D Printer",
+          "bayLabel": "Sample Lab · 3D Printing Hub, Room 08",
+          "rationale": "Confirmed free window on 3D Printer today with zero conflicting bookings."
+        },
+        {
+          "id": "alt-2",
+          "badge": "Compatible Tool",
+          "score": 90,
+          "timeLabel": "2026-12-20, 10:00 – 12:00",
+          "date": "2026-12-20",
+          "startHour": 10,
+          "durationHours": 2,
+          "equipmentId": "eq-laser-cutter",
+          "equipmentName": "Laser Cutter",
+          "bayLabel": "Sample Lab · 3D Printing Hub, Room 08",
+          "rationale": "Keeps your exact 10:00 time on Laser Cutter (3D Printing & Making)."
+        },
+        {
+          "id": "alt-3",
+          "badge": "Next Day Open",
+          "score": 85,
+          "timeLabel": "2026-12-21, 09:00 – 11:00",
+          "date": "2026-12-21",
+          "startHour": 9,
+          "durationHours": 2,
+          "equipmentId": "eq-3d-printer",
+          "equipmentName": "3D Printer",
+          "bayLabel": "Sample Lab · 3D Printing Hub, Room 08",
+          "rationale": "Open 2h window on 3D Printer (2026-12-21) with verified availability."
+        }
+      ],
+      "timelineBlocks": [
+        {
+          "hourLabel": "08:00",
+          "startHour": 8,
+          "label": "Suggested Slot",
+          "kind": "ai_suggested"
+        },
+        {
+          "hourLabel": "10:00",
+          "startHour": 10,
+          "label": "Conflict (2)",
+          "kind": "conflict"
+        },
+        {
+          "hourLabel": "12:00",
+          "startHour": 12,
+          "label": "Open",
+          "kind": "open"
+        },
+        {
+          "hourLabel": "14:00",
+          "startHour": 14,
+          "label": "Open",
+          "kind": "open"
+        },
+        {
+          "hourLabel": "16:00",
+          "startHour": 16,
+          "label": "Open",
+          "kind": "open"
+        },
+        {
+          "hourLabel": "18:00",
+          "startHour": 18,
+          "label": "Open",
+          "kind": "open"
+        }
+      ],
+      "selectedAlternativeId": "alt-1"
+    },
     {
       "id": "fs-7880",
       "caseCode": "CASE #FS-7880",
@@ -1735,6 +2037,33 @@
     }
   ],
   "notifications": [
+    {
+      "id": "ntf-1796208897458",
+      "userId": "usr-1796208883784",
+      "title": "Reservation Confirmed",
+      "message": "3D Printer • 2026-12-20 at 10:00 (2h).",
+      "type": "confirmed",
+      "read": false,
+      "createdAt": "2026-12-02T10:54:57.458Z"
+    },
+    {
+      "id": "ntf-1796208570733",
+      "userId": "usr-1796208554629",
+      "title": "Reservation Confirmed",
+      "message": "3D Printer • invalid-date at 10:00 (2h).",
+      "type": "confirmed",
+      "read": false,
+      "createdAt": "2026-12-02T10:49:30.733Z"
+    },
+    {
+      "id": "ntf-1796208381893",
+      "userId": "usr-1796208363654",
+      "title": "Reservation Confirmed",
+      "message": "Arduino Starter Kit • 2026-12-10 at 10:00 (2h).",
+      "type": "confirmed",
+      "read": false,
+      "createdAt": "2026-12-02T10:46:21.893Z"
+    },
     {
       "id": "ntf-1795429127879",
       "userId": "usr-alex",

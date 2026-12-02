@@ -1,6 +1,9 @@
 import 'dotenv/config';
 import path from 'node:path';
 import express from 'express';
+import helmet from 'helmet';
+import cors from 'cors';
+import rateLimit from 'express-rate-limit';
 import { createClient } from '@supabase/supabase-js';
 import {
   isSupabaseAuthReady,
@@ -60,6 +63,25 @@ function handleRouteError(res: express.Response, err: unknown, defaultStatus = 4
 
 export async function createApp() {
   const app = express();
+
+  // Security middleware
+  app.use(helmet({
+    contentSecurityPolicy: false, // Disable CSP for development flexibility
+    crossOriginEmbedderPolicy: false,
+  }));
+  app.use(cors({
+    origin: process.env.FRONTEND_URL || true, // Allow all origins in development, restrict in production
+    credentials: true,
+    methods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
+  }));
+  app.use(rateLimit({
+    windowMs: 15 * 60 * 1000, // 15 minutes
+    max: 100, // Limit each IP to 100 requests per window
+    message: { error: 'Too many requests, please try again later.' },
+    standardHeaders: true,
+    legacyHeaders: false,
+  }));
 
   app.use(express.json({ limit: '1mb' }));
 
@@ -764,6 +786,10 @@ export async function createApp() {
       res.status(400).json({ error: 'Project title, description, and deadline are required.' });
       return;
     }
+    if (!isValidDateFormat(String(deadline))) {
+      res.status(400).json({ error: 'Deadline must be in YYYY-MM-DD format.' });
+      return;
+    }
     try {
       const created = isSupabaseServerConfigured()
         ? await supabaseDb.createProject({
@@ -920,6 +946,20 @@ export async function createApp() {
     }
   });
 
+  // Date validation helper
+  function isValidDateFormat(dateStr: string): boolean {
+    const regex = /^\d{4}-\d{2}-\d{2}$/;
+    if (!regex.test(dateStr)) return false;
+    const [year, month, day] = dateStr.split('-').map(Number);
+    const date = new Date(Date.UTC(year, month - 1, day));
+    return (
+      !isNaN(date.getTime()) &&
+      date.getUTCFullYear() === year &&
+      date.getUTCMonth() === month - 1 &&
+      date.getUTCDate() === day
+    );
+  }
+
   app.post('/api/bookings', requireAuth, async (req: AuthenticatedRequest, res) => {
     const { equipmentId, projectId, date, startHour, durationHours, submitToFairSlotOnConflict } =
       req.body ?? {};
@@ -929,6 +969,7 @@ export async function createApp() {
     if (
       !equipmentId ||
       !date ||
+      !isValidDateFormat(String(date)) ||
       !Number.isInteger(parsedStart) ||
       parsedStart < 7 ||
       parsedStart > 21 ||
@@ -936,7 +977,7 @@ export async function createApp() {
       parsedDuration < 1 ||
       parsedDuration > 8
     ) {
-      res.status(400).json({ error: 'Invalid equipment, date, start time, or duration.' });
+      res.status(400).json({ error: 'Invalid equipment, date (must be YYYY-MM-DD), start time, or duration.' });
       return;
     }
 
